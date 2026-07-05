@@ -1,0 +1,15 @@
+body {
+    background-image: url("background.png");
+}
+
+#clickonthebuttonbelow {
+    font-family: "Comfortaa", sans-serif;
+    text-align: center;
+}
+
+#gif {
+    display: block;
+    margin: 0 auto;
+    cursor: pointer;
+}
+
